@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f8f9fa;
+  color: #222;
+  margin: 0;
+  padding: 2em;
+}
+button {
+  background: #0b79d0;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 1em;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.numero {
+  font-size: 6em;
+  color: #0b79d0;
+}
+.tv {
+  background: black;
+  color: white;
+}

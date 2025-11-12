@@ -1,0 +1,21 @@
+{
+  "name": "filafacil",
+  "version": "1.0.0",
+  "description": "PWA para gerenciamento de filas de espera com Supabase Realtime",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.43.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.19.2",
+    "qrcode": "^1.5.3",
+    "web-push": "^3.6.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
